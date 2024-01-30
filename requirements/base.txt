@@ -23,5 +23,5 @@ django-redis==5.4.0  # https://github.com/jazzband/django-redis
 # New
 # ------------------------------------------------------------------------------
 beautifulsoup4==4.12.2
-aiohttp==3.8.6
+aiohttp==3.9.3
 lxml==4.9.3
